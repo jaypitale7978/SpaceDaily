@@ -24,7 +24,6 @@ class Splash extends StatelessWidget {
                 color: Colors.white,
                 fontSize: 26,
                 fontWeight: FontWeight.bold,
-
               ),
             ),
           ),
