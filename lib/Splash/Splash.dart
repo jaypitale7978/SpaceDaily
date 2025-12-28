@@ -15,7 +15,7 @@ class Splash extends StatelessWidget {
             ),
           ),
            Positioned(
-             right:MediaQuery.sizeOf(context).width/7 ,
+             right:MediaQuery.sizeOf(context).width/7,
              top: MediaQuery.sizeOf(context).height/1.5,
 
             child: Text(
@@ -24,6 +24,7 @@ class Splash extends StatelessWidget {
                 color: Colors.white,
                 fontSize: 26,
                 fontWeight: FontWeight.bold,
+
               ),
             ),
           ),
